@@ -1,0 +1,8 @@
+iShape - cara memasang sebagai aplikasi
+
+1. Ekstrak zip ini.
+2. Unggah semua file ke hosting HTTPS (contoh: GitHub Pages atau Netlify).
+3. Buka alamatnya di Chrome HP, lalu menu titik tiga > Instal aplikasi / Tambahkan ke layar utama.
+4. Kalau ingin file APK: masukkan alamat yang sama ke pwabuilder.com, pilih Android.
+
+Catatan: font SF UI di dalam halaman adalah milik Apple. Cek lisensinya sebelum menyebarkan aplikasi ini.
